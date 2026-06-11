@@ -1,0 +1,10 @@
+{"question":"¿Tienen disfraces para perros?","expected_sources":["categories:mascotas-disfraces","products:"]}
+{"question":"¿Hay ropa para perros?","expected_sources":["categories:mascotas-ropa","products:"]}
+{"question":"¿Qué opciones tienen para Halloween?","expected_sources":["categories:halloween","products:"]}
+{"question":"¿Cuál es el horario de atención?","expected_sources":["business_schedule:weekly"]}
+{"question":"¿Cuál es el WhatsApp de Retazos?","expected_sources":["business_settings:1"]}
+{"question":"¿Cómo se reserva un disfraz?","expected_sources":["faqs:"]}
+{"question":"¿Se devuelve el depósito?","expected_sources":["faqs:"]}
+{"question":"¿Tienen trajes de Spiderman?","expected_sources":["products:"]}
+{"question":"¿Hay disfraces de Navidad?","expected_sources":["categories:navidad","products:"]}
+{"question":"¿Tienen accesorios como coronas o capas?","expected_sources":["categories:accesorios","products:"]}

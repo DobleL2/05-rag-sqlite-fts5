@@ -1,0 +1,4 @@
+streamlit>=1.35
+
+# Optional: install notebook tooling if you want to run the .ipynb files.
+# jupyterlab

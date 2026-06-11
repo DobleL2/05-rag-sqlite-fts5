@@ -1,0 +1,4 @@
+streamlit>=1.35
+nbconvert>=7.16
+ipykernel>=6.29
+jupyter-client>=8.6
